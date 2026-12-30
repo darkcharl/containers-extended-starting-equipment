@@ -495,8 +495,6 @@ add equipment entry "OBJ_Camp_Pack"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_AdventuringTools"
 add equipmentgroup
-add equipment entry "OBJ_Bag_AlchemyPouch"
-add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_ArcheryWeaponsChest"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_ArmorChest"
@@ -528,8 +526,6 @@ add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_InstrumentsCase"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_JewelryBox"
-add equipmentgroup
-add equipment entry "OBJ_Keychain"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_MeleeWeaponsChest"
 add equipmentgroup
@@ -582,8 +578,6 @@ add equipment entry "OBJ_Camp_Pack"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_AdventuringTools"
 add equipmentgroup
-add equipment entry "OBJ_Bag_AlchemyPouch"
-add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_ArcheryWeaponsChest"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_ArmorChest"
@@ -615,8 +609,6 @@ add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_InstrumentsCase"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_JewelryBox"
-add equipmentgroup
-add equipment entry "OBJ_Keychain"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_MeleeWeaponsChest"
 add equipmentgroup
@@ -669,8 +661,6 @@ add equipment entry "OBJ_Camp_Pack"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_AdventuringTools"
 add equipmentgroup
-add equipment entry "OBJ_Bag_AlchemyPouch"
-add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_ArcheryWeaponsChest"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_ArmorChest"
@@ -702,8 +692,6 @@ add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_InstrumentsCase"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_JewelryBox"
-add equipmentgroup
-add equipment entry "OBJ_Keychain"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_MeleeWeaponsChest"
 add equipmentgroup
@@ -787,8 +775,6 @@ add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_InstrumentsCase"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_JewelryBox"
-add equipmentgroup
-add equipment entry "OBJ_Keychain"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_MeleeWeaponsChest"
 add equipmentgroup
@@ -1599,62 +1585,6 @@ add equipmentgroup
 add equipment entry "ARM_Camp_Body_Minthara"
 add equipmentgroup
 add equipment entry "ARM_Camp_Shoes_Minthara"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_AdventuringTools"
-add equipmentgroup
-add equipment entry "OBJ_Bag_AlchemyPouch"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_ArcheryWeaponsChest"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_ArmorChest"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_BagOfHolding"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_BookBag"
-add equipmentgroup
-add equipment entry "OBJ_Backpack_CampSupplies"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_CloakBox"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_CoatingsCase"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_CoinSack"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_DyeRack"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_ExplosivesBarrel"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_FootwearBox"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_GloveBox"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_GrenadeContainer"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_HeadwearBox"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_InstrumentsCase"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_JewelryBox"
-add equipmentgroup
-add equipment entry "OBJ_Keychain"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_MeleeWeaponsChest"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_PotionCase"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_ScrollCase"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_ShieldsChest"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_StoryItems"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_ThrownWeaponsChest"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_Quiver"
-add equipmentgroup
-add equipment entry "OBJ_ContainersExtended_Wardrobe"
-add equipmentgroup
-add equipment entry "OBJ_Bag_AlchemyPouch"
 add equipmentgroup
 add equipment entry "OBJ_ContainersExtended_AdventuringTools"
 add equipmentgroup
